@@ -1,4 +1,6 @@
 ## Hi there 👋
+## Trần Lữ Bảo Đạt, MSSV: 2553004
+## Yêu thích tìm tòi cái mới
 
 <!--
 **tranlubaodat/tranlubaodat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
